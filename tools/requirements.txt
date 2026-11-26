@@ -1,0 +1,1 @@
+# Nenhuma dependencia externa. Requer Python 3.8+ (biblioteca padrao).
